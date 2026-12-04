@@ -27,7 +27,7 @@ Names are role descriptions. Actual GitHub users, teams, delegates, and backups 
 3. **Expand routing as needed.** Reviewers may identify additional product owners, identity/SailPoint owners, Service Desk, data owners, vendors, accessibility specialists, or other affected parties. Record each additional route, why it is needed, whether approval is required, an accountable representative, and its disposition. Resolve added routes before approval.
 4. **Perform technical and pillar reviews.** At least one District ITS technical peer other than the author reviews the exact candidate commit and evidence. Every required pillar and additional required route reviews its impact. Work can proceed in parallel; findings and dependencies must remain visible in the pull request or approved evidence system.
 5. **Complete CyberSecurity review.** CyberSecurity participates early as appropriate and records final approval after technical and other required reviews are complete. The final CyberSecurity approver must be distinct from the author and approving technical peer. An earlier security comment does not substitute for final approval.
-6. **Verify and authorize.** A maintainer verifies resolved routing, all required approvals for the final candidate, resolved findings/discussions, checks, code notes, validation, and recovery evidence. Production still requires the applicable change/deployment authorization and an approved immutable artifact.
+6. **Verify and authorize.** A maintainer verifies resolved routing, all required approvals for the final candidate, resolved findings/discussions, checks, code notes, validation, and recovery evidence. Production still requires the District ITS CAB approval recorded by TeamDynamix change number and an approved immutable artifact.
 
 ## Decisions and project impact
 
@@ -66,3 +66,8 @@ This policy and its templates document responsibilities. They do not configure i
 - [Pull request template](./.github/pull_request_template.md)
 
 Governance changes affect all five pillars: route this proposal to representatives of all five and CyberSecurity before treating it as adopted. Project code and production approvals are recorded independently in each project.
+
+## Operational script controls
+
+The proposed [operational script standard](./docs/operational-script-standard.md) adds mandatory engineering controls and seven sequential production gates from the supplied policy and checklist. Review the [source mapping](./docs/source-coverage.md), [PR checklist](./templates/script-pr-checklist.md) and [per-run execution record](./templates/script-execution-record.md). Production execution requires default report-only behavior, explicit execution, bounded changes, verified recovery, the exact merged artifact and separate CAB / TeamDynamix authorization. Legacy gaps require findings and remediation, not assumed compliance. These additions require all-five-pillar review and formal adoption alongside the existing framework.
+
