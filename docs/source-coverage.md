@@ -30,7 +30,7 @@ The source orders merge/static review before final test evidence. Tests can run 
 - [Operational standard](./operational-script-standard.md)
 - [Script PR checklist](../templates/script-pr-checklist.md)
 - [Execution record](../templates/script-execution-record.md)
-- [Shikomi assessment](./shikomi-feature-assessment.md)
+- [code review tooling guide](./review-tooling.md)
 - [Adoption and enforcement limits](./review-tooling-adoption.md)
 
 Original document hashes and extraction method are recorded in [source provenance](./source-documents/README.md).

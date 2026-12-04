@@ -34,7 +34,6 @@ Reusable pillar-approval and lint workflows, caller templates and CODEOWNERS are
 
 Project changes remain in their existing review branches until the applicable reviews are complete. Record the central config PR merge commit in each GOVERNANCE-ADOPTION.md after merge; until then use PENDING — set after .github PR merges. Policy review evidence is tracked in [APPROVAL.md](./APPROVAL.md).
 
-## Operational script standard and Shikomi-inspired starters
+## Operational script standard and project review starters
 
 Review the [new adoption guidance](./review-tooling-adoption.md) and [source coverage](./source-coverage.md). The expanded project starter adds README, changelog, optional assistant instructions, ignore rules and local hook configuration. Copying these files does not install hooks, activate CI or implement missing script controls. Add script-review and execution-record links through a project review and record the actual adopted central commit. All prior project findings and pending approvals remain in force.
-

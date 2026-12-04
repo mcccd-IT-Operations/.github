@@ -4,7 +4,7 @@ Status: candidate templates and guidance; no organization settings, hooks, produ
 
 ## Central review
 
-Review the [operational standard](./operational-script-standard.md), [source coverage](./source-coverage.md) and [Shikomi assessment](./shikomi-feature-assessment.md) with all five pillars. Record adoption and any unresolved interpretation in the existing framework approval record. Preserve the distinction between proposed policy, implemented project controls and verified GitHub enforcement.
+Review the [operational standard](./operational-script-standard.md), [source coverage](./source-coverage.md) and [code review tooling guide](./review-tooling.md) with all five pillars. Record adoption and any unresolved interpretation in the existing framework approval record. Preserve the distinction between proposed policy, implemented project controls and verified GitHub enforcement.
 
 The configured governance repository is currently `.github`; the requested `its-review-framework` split has not been completed. Apply this package to the reviewed governance branch after re-reading live files. If governance moves, update policy links and preserve `.github` for the organization profile and eligible default community templates. Never rely on a repository rename redirect for reusable Actions workflows.
 
@@ -21,7 +21,7 @@ The state-changing parts of Adobe reset, Blueprint creation/scoping/removal, com
 
 ## Local checks
 
-The optional project hook template references Betterleaks `v1.7.3` and pre-commit-hooks `v4.5.0`, matching inspected upstream patterns. The Betterleaks hook declaration was verified at that revision; its default hook uses a Go environment. Review and approve dependencies/revisions (prefer immutable commit pins for rollout), tool availability and restricted-network behavior before installation.
+The optional project hook template references Betterleaks `v1.7.3` and pre-commit-hooks `v4.5.0`. The Betterleaks hook declaration was verified at that revision; its default hook uses a Go environment. Review and approve dependencies/revisions (prefer immutable commit pins for rollout), tool availability and restricted-network behavior before installation.
 
 After installing an approved pre-commit toolchain, from the actual project checkout:
 
@@ -34,7 +34,7 @@ Hooks run locally and can be bypassed. Record results and run appropriate approv
 
 ## CI and version checks
 
-Use the existing District lint and pillar-approval candidates once their owners review and activate them. Avoid duplicating or weakening them through upstream generator output. Verify actual required-check names, current-head behavior, least-privilege tokens, team membership and extra routing. These templates do not activate those controls.
+Use the existing District lint and pillar-approval candidates once their owners review and activate them. Preserve their review controls when introducing new generators or workflows. Verify actual required-check names, current-head behavior, least-privilege tokens, team membership and extra routing. These templates do not activate those controls.
 
 Add project-specific version checks only after explicitly defining entry points, version declarations, documentation and package metadata. Compare every shipped implementation against the declared release and changelog. Use read-only PR checks without production secrets; never run candidate code under a privileged `pull_request_target` context. Installing a local hook is not equivalent to a server-required check.
 

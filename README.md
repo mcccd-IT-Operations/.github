@@ -22,7 +22,7 @@ Obtain technical peer review, required impact reviews and final CyberSecurity ap
 
 Use the [operational script standard](./docs/operational-script-standard.md), [PR checklist](./templates/script-pr-checklist.md) and [per-run execution record](./templates/script-execution-record.md). Review code and evidence here; execute production changes only through the separate approved change process. These additions are proposed controls; they do not attest that existing scripts implement them.
 
-- [Shikomi feature assessment and selected adaptations](./docs/shikomi-feature-assessment.md)
+- [Code review tooling and project improvements](./docs/review-tooling.md)
 - [Source documents and requirement coverage](./docs/source-coverage.md)
 - [Adoption, local tooling and enforcement limits](./docs/review-tooling-adoption.md)
 - [Code-note starter](./templates/script-review-header.txt), [manifest columns](./templates/change-manifest.csv) and expanded [project starter](./templates/project/)
