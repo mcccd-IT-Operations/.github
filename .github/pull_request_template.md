@@ -39,3 +39,19 @@ Maintainer verification and separate production authorization:
 CAB / TeamDynamix change number:
 
 Missing approvals or unresolved routes can delay the project. Record blocker, owner, next action, follow-up and schedule impact. Silence is not approval. New changes require reassessment and final-commit approvals. Checklists/templates do not enforce GitHub merge rules.
+
+## Operational script controls and execution handoff
+
+Follow the [script PR checklist](https://github.com/mcccd-IT-Operations/.github/blob/main/templates/script-pr-checklist.md) and [seven-gate standard](https://github.com/mcccd-IT-Operations/.github/blob/main/docs/operational-script-standard.md). This guidance is proposed pending framework adoption; report actual compliance and gaps.
+
+Change ticket / target environments / expected blast radius:
+Default dry run and explicit execute / maximum-change threshold:
+Idempotency / failure, timeout and backoff evidence:
+Static/secret scans and tests (tool versions, results, candidate):
+Sandbox permissions, realistic scale and performance evidence:
+Version/changelog/download consistency:
+Unimplemented controls, findings, owners and remediation:
+Separate [execution record](https://github.com/mcccd-IT-Operations/.github/blob/main/templates/script-execution-record.md) location for production manifest, backup, CAB authorization, exact merged artifact, canary, logs and reconciliation:
+
+Leave post-execution evidence pending until an authorized run occurs. For documentation-only changes, explain execution-gate applicability. These fields do not replace pillar approvals or production authorization.
+

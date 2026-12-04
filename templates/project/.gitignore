@@ -1,0 +1,20 @@
+# Keep real configuration, secrets and runtime evidence out of commits.
+.env
+.env.*
+!.env.example
+*_secrets
+.jamf_secrets
+*.key
+*.p12
+*.pfx
+config.json
+!config.example.json
+logs/
+artifacts/runtime/
+manifests/private/
+.DS_Store
+__pycache__/
+*.pyc
+
+# Review additional project-specific paths. Ignore rules neither scan for secrets
+# nor remove files already tracked in Git. Keep sanitized examples versioned.

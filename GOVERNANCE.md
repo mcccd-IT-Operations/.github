@@ -66,3 +66,8 @@ This policy and its templates document responsibilities. They do not configure i
 - [Pull request template](./.github/pull_request_template.md)
 
 Governance changes affect all five pillars: route this proposal to representatives of all five and CyberSecurity before treating it as adopted. Project code and production approvals are recorded independently in each project.
+
+## Operational script controls
+
+The proposed [operational script standard](./docs/operational-script-standard.md) adds mandatory engineering controls and seven sequential production gates from the supplied policy and checklist. Review the [source mapping](./docs/source-coverage.md), [PR checklist](./templates/script-pr-checklist.md) and [per-run execution record](./templates/script-execution-record.md). Production execution requires default report-only behavior, explicit execution, bounded changes, verified recovery, the exact merged artifact and separate CAB / TeamDynamix authorization. Legacy gaps require findings and remediation, not assumed compliance. These additions require all-five-pillar review and formal adoption alongside the existing framework.
+

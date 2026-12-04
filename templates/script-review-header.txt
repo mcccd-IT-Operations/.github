@@ -1,0 +1,22 @@
+PURPOSE: <operational problem and expected outcome>
+ATTRIBUTION: <original author, editors and actual edit dates>
+VERSION: <version; changelog and immutable candidate reference>
+IMPACT: <users, products, support teams, target scope and maximum changes>
+CONTEXT: <OS/runtime, execution account/session, privileges and dependencies>
+INPUTS: <parameters, validated defaults, sensitive inputs by reference only>
+SAFE MODE: <default report-only behavior, explicit execute switch and tests>
+OUTPUTS: <manifest, secret-safe logs, error/exit contract>
+RECOVERY: <abort criteria, rollback/snapshot, irreversible limitations>
+VALIDATION: <performed/not performed; evidence and known findings>
+GOVERNANCE: <five-pillar and additional routes; PR/approval record>
+STATUS: <review candidate; no production approval unless evidenced>
+
+Convert these fields to native comments/help. Put a shebang or mandatory language
+directive first; preserve PowerShell parameter/help placement. Before each major
+section, explain WHAT it does and WHY it exists, especially selection, limits,
+privilege changes, external calls, retries, writes and verification.
+
+WHAT: <section behavior>
+WHY: <operational reason and dependencies>
+CHANGED: <difference from the prior version and rationale, when applicable>
+IMPACT / FAILURE: <side effects, stopping rules and recovery implications>
